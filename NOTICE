@@ -1,0 +1,16 @@
+LiteTV Launcher
+
+LiteTV Launcher is an independently maintained derivative of FLauncher through
+the Zomp fork (https://github.com/zompinc/flauncher, commit
+9188d9b41bcb57f07c5c47c456ed74f073e56ea0).
+
+FLauncher copyright © 2021 Étienne Fesser. The original logo is credited to
+Katie (@fureturoe) and the original design to @FXCostanzo. Upstream copyright
+and license notices are preserved in the source. This repository starts from
+a public source snapshot; the original history is available in the upstream
+repository identified above.
+
+LiteTV modifications began in 2026 and include the TV-first interface, channel
+catalog and guide, system integration, and Ambient Mode. See README.md for features and LICENSE for GNU GPL version 3.
+AndroidX Media3 is licensed under Apache-2.0. Ambient media sources, authors,
+and licenses are listed in scripts/ambient-sources.json.

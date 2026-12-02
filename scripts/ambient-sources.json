@@ -1,0 +1,112 @@
+[
+  {
+    "id": "fire",
+    "file": "Fireplace_1_2021-02-14.webm",
+    "author": "FASTILY",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Fireplace_1_2021-02-14.webm",
+    "start": 0.2,
+    "duration": 15,
+    "height": 1080
+  },
+  {
+    "id": "fish",
+    "file": "Unterwasserwelt,_Korallenriff_im_Roten_Meer_DSCF1654.webm",
+    "author": "Kora27",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Unterwasserwelt%2C_Korallenriff_im_Roten_Meer_DSCF1654.webm",
+    "start": 20,
+    "duration": 60,
+    "height": 1080
+  },
+  {
+    "id": "ocean",
+    "file": "Strandwellenfrequenz_(etwa_0,3_Hertz).webm",
+    "author": "Rhetos",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Strandwellenfrequenz_(etwa_0%2C3_Hertz).webm",
+    "start": 5,
+    "duration": 68,
+    "height": 1080
+  },
+  {
+    "id": "beach",
+    "file": "DJI_0147_Soothing_South_Coast_Waves.webm",
+    "author": "The No Nonsense Group",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:DJI_0147_Soothing_South_Coast_Waves.webm",
+    "start": 0.3,
+    "duration": 20,
+    "height": 1080
+  },
+  {
+    "id": "aurora",
+    "file": "Aurora_borealis_timelapse.webm",
+    "author": "Harriniva Hotels&Safaris",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_timelapse.webm",
+    "start": 23,
+    "duration": 53,
+    "height": 1080
+  },
+  {
+    "id": "rain",
+    "file": "Radevormwald_-_Raindrops_on_a_window_08_(1)_ies.webm",
+    "author": "Frank Vincentz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Radevormwald_-_Raindrops_on_a_window_08_(1)_ies.webm",
+    "start": 4,
+    "duration": 90,
+    "height": 1080
+  },
+  {
+    "id": "mountains",
+    "file": "Lelex_Crozet_Montoisey01_2016-01-23.webm",
+    "author": "KlausFoehl",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Lelex_Crozet_Montoisey01_2016-01-23.webm",
+    "start": 4,
+    "duration": 65,
+    "height": 1080
+  },
+  {
+    "id": "forest",
+    "file": "Forests_in_Iran_09.ogv",
+    "author": "Mostafameraji",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Forests_in_Iran_09.ogv",
+    "start": 1,
+    "duration": 38,
+    "height": 1080
+  },
+  {
+    "id": "space",
+    "file": "Milky_way_-route_292_shiga_kusatsu_road-_1920x1080.webm",
+    "author": "mockmoon2000",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Milky_way_-route_292_shiga_kusatsu_road-_1920x1080.webm",
+    "start": 4,
+    "duration": 80,
+    "height": 1080
+  },
+  {
+    "id": "city",
+    "file": "City_at_night.webm",
+    "author": "Editor",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:City_at_night.webm",
+    "start": 0.2,
+    "duration": 28,
+    "height": 1080
+  }
+]
