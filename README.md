@@ -2,6 +2,12 @@
 
 LiteTV — домашний экран для Android TV с управлением пультом. **v0.9.15 Preview** проверена на Hartens HTY-43FHD06B-S2-T9 с Android 11 и YaOS.
 
+## Скачать APK
+
+[Универсальная сборка](https://github.com/Bicucha/litetv-launcher/releases/download/v0.9.15/LiteTV-v0.9.15-Standard-universal-release.apk) · [ARM32 для Hartens](https://github.com/Bicucha/litetv-launcher/releases/download/v0.9.15/LiteTV-v0.9.15-Standard-armeabi-v7a-release.apk) · [Страница выпуска и SHA-256](https://github.com/Bicucha/litetv-launcher/releases/tag/v0.9.15)
+
+Если архитектура телевизора неизвестна, скачайте универсальный APK.
+
 ## Почему появился LiteTV
 
 LiteTV начался с конкретной проблемы на Hartens с YaOS. Штатная главная тормозила, на ней было много рекламы, а возможностей настроить экран под себя не хватало. Хотелось быстро открывать приложения и телеканалы с пульта и самому решать, что показывать на главной.
